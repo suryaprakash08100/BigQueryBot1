@@ -1,0 +1,32 @@
+bigquery:
+  # Allowed datasets that MCP can access
+  allowed_datasets:
+    - analytics
+
+  # Optional: restrict tables (empty = allow all in dataset)
+  # allowed_tables:
+  #   - users
+  #   - orders
+
+  # Enforce max rows to avoid heavy scans
+  max_rows: 1000
+
+  # Allow only SELECT queries
+  allowed_operations:
+    - SELECT
+
+  # Block these SQL keywords explicitly
+  blocked_keywords:
+    - INSERT
+    - UPDATE
+    - DELETE
+    - DROP
+    - ALTER
+    - TRUNCATE
+
+agent:
+  # Whether to return generated SQL in API response
+  return_generated_sql: true
+
+  # Whether to summarize result in natural language
+  summarize_result: true

@@ -1,0 +1,79 @@
+# ================================
+# Python
+# ================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# ================================
+# Environment & Secrets
+# ================================
+.env
+.env.*
+*.env
+
+# GCP / Service Account keys
+*.json
+gcp-keys/
+credentials/
+service-account*.json
+
+# ================================
+# Logs
+# ================================
+*.log
+logs/
+log/
+
+# ================================
+# IDE / Editor
+# ================================
+.vscode/
+.idea/
+*.iml
+
+# ================================
+# OS files
+# ================================
+.DS_Store
+Thumbs.db
+
+# ================================
+# FastAPI / Uvicorn
+# ================================
+*.pid
+*.sock
+
+# ================================
+# Testing / Coverage
+# ================================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ================================
+# Build / Distribution
+# ================================
+build/
+dist/
+wheelhouse/
+
+# ================================
+# MCP / Runtime Artifacts
+# ================================
+sessions/
+artifacts/
+memory/
+
+# ================================
+# Jupyter (if any)
+# ================================
+.ipynb_checkpoints/
